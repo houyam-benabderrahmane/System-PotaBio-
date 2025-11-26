@@ -1,0 +1,40 @@
+/* .root {
+    -fx-font-family: 'Arial';
+}
+
+.button {
+    -fx-background-radius: 5;
+    -fx-padding: 8 15 8 15;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0.5, 0, 0);
+}
+
+.progress-bar {
+    -fx-accent: #4c9900;
+}
+
+.text-area {
+    -fx-background-color: rgba(255, 255, 255, 0.9);
+    -fx-border-color: #65432199;
+    -fx-border-width: 1;
+    -fx-border-radius: 5;
+}
+
+.combo-box {
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-padding: 2;
+}
+
+.separator .line {
+    -fx-background-color: #65432199;
+    -fx-border-color: #65432199;
+    -fx-border-width: 1;
+}
+
+.label {
+    -fx-text-fill: #333333;
+} */
